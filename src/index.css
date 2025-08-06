@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0ff;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0cc;
+}
+
+/* Smooth transitions */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Canvas anti-aliasing */
+canvas {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Custom range slider styles */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: #0ff;
+  cursor: pointer;
+  border: 2px solid #111;
+  box-shadow: 0 2px 4px rgba(0, 255, 255, 0.3);
+}
+
+.slider::-webkit-slider-thumb:hover {
+  background: #0cc;
+  box-shadow: 0 2px 6px rgba(0, 255, 255, 0.5);
+}
+
+.slider::-moz-range-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: #0ff;
+  cursor: pointer;
+  border: 2px solid #111;
+  box-shadow: 0 2px 4px rgba(0, 255, 255, 0.3);
+}
+
+.slider::-moz-range-thumb:hover {
+  background: #0cc;
+  box-shadow: 0 2px 6px rgba(0, 255, 255, 0.5);
+}
+
+.slider::-webkit-slider-track {
+  background: transparent;
+  border: none;
+}
+
+.slider::-moz-range-track {
+  background: transparent;
+  border: none;
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #0ff;
+  outline-offset: 2px;
+} 
